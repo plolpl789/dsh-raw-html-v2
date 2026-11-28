@@ -1,0 +1,27 @@
+# dk 排除声明（.gitignore 语法）。一次写清目录级/文件级排除。
+# —— 生成物 / 内部数据 ——
+.flashgrep-index-engine/**
+.dk/**
+
+# —— 字体二进制（不建卡）——
+assets/fonts/**
+assets/vendor/fonts/**
+
+# —— 第三方压缩库（不可编辑，不建卡）——
+assets/vendor/katex.min.js
+assets/vendor/katex.min.css
+assets/vendor/katex-vd.css
+assets/vendor/mermaid.min.js
+assets/vendor/auto-render.min.js
+
+# —— 展示截图 ——
+docs/showcase/**
+
+# —— 锁文件 / 许可证 / git 元数据 ——
+pnpm-lock.yaml
+LICENSE
+.gitignore
+.dkignore
+
+# dk:proposed
+AGENTS.md
